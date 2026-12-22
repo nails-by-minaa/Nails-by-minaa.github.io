@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#59373a">
+<meta name="description" content="Nails by Mina, nail art et beauté à Alger centre.">
+<meta property="og:title" content="Nails by Mina | Nail art & beauté à Alger">
+<meta property="og:description" content="Des mains soignées et une touche de beauté au quotidien.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E💅%3C/text%3E%3C/svg%3E">
+<title>Nails by Mina | Nail art &amp; beauté à Alger</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:system-ui,sans-serif;background:#fbf5f2;color:#3b2527;line-height:1.6}
+  header{background:#59373a;color:#fbf5f2;text-align:center;padding:72px 20px}
+  h1{font-family:Georgia,serif;font-size:2.4rem;font-weight:400}
+  h2{font-family:Georgia,serif;font-weight:400;color:#59373a;margin-bottom:16px}
+  header p{margin:12px 0 28px;opacity:.9}
+  .btn{display:inline-block;background:#f3d5cf;color:#59373a;padding:14px 28px;border-radius:40px;text-decoration:none;font-weight:600}
+  section{max-width:640px;margin:0 auto;padding:44px 20px;text-align:center}
+  .card{background:#fff;border-radius:16px;padding:20px;margin-bottom:12px}
+  footer{text-align:center;padding:24px;font-size:.85rem;opacity:.7}
+</style>
+</head>
+<body>
+<header>
+  <h1>Nails by Mina</h1>
+  <p>Nail art &amp; beauté à Alger centre</p>
+  <a class="btn" href="#contact">Prendre rendez-vous</a>
+</header>
+
+<section>
+  <h2>Nos prestations</h2>
+  <!-- Modifiez les prestations ici -->
+  <div class="card"><strong>Manucure</strong><br>Des mains soignées au quotidien.</div>
+  <div class="card"><strong>Pose de vernis</strong><br>Une couleur nette et élégante.</div>
+  <div class="card"><strong>Nail art</strong><br>Des décorations selon vos envies.</div>
+</section>
+
+<section id="contact">
+  <h2>Rendez-vous</h2>
+  <p>Alger centre</p><br>
+  <a class="btn" id="tel">Numéro bientôt disponible</a>
+</section>
+
+<footer>© Nails by Mina</footer>
+
+<script>
+  // Écrivez le numéro entre les guillemets, ex : "0XXXXXXXXX"
+  const TELEPHONE = "";
+  if (TELEPHONE) {
+    const a = document.getElementById("tel");
+    a.href = "tel:" + TELEPHONE;
+    a.textContent = "Appeler le " + TELEPHONE;
+  }
+</script>
+</body>
+</html>
